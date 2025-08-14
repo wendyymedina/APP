@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <item
+        android:id="@+id/nav_quienes_somos"
+        android:icon="@drawable/ic_info"
+        android:title="¿Quiénes Somos?" />
+    <item
+        android:id="@+id/nav_articulos"
+        android:icon="@drawable/ic_article"
+        android:title="Artículos" />
+    <item
+        android:id="@+id/nav_contacto"
+        android:icon="@drawable/ic_contact"
+        android:title="Contacto" />
+
+    <!-- Nuevo ítem para Mis Reservas -->
+    <item
+        android:id="@+id/nav_mis_reservas"
+        android:icon="@drawable/ic_reservas"
+        android:title="Mis Reservas" />
+
+    <!-- Separador opcional para agrupar elementos -->
+    <item android:title="Cuenta">
+        <menu>
+            <item
+                android:id="@+id/nav_iniciar_sesion"
+                android:icon="@drawable/ic_login"
+                android:title="Iniciar Sesión" />
+            <item
+                android:id="@+id/nav_registro"
+                android:icon="@drawable/ic_register"
+                android:title="Registro" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+
+</menu>

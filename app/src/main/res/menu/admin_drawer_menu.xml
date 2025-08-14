@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_articulos_admin_crud"
+            android:icon="@drawable/ic_crud"
+            android:title="Gestión de Artículos (Admin)" />
+        <item
+            android:id="@+id/nav_admin_dashboard"
+            android:icon="@drawable/ic_dashboard"
+            android:title="Dashboard de Admin" />
+        <item
+            android:id="@+id/nav_admin_users"
+            android:icon="@drawable/ic_users"
+            android:title="Gestión de Usuarios (Admin)" />
+    </group>
+
+    <item android:title="General">
+        <menu>
+            <item
+                android:id="@+id/nav_articulos"
+                android:icon="@drawable/ic_articulos"
+                android:title="Artículos (Cliente)" />
+            <item
+                android:id="@+id/nav_mis_reservas"
+                android:icon="@drawable/ic_reservas"
+                android:title="Mis Reservas" />
+            <item
+                android:id="@+id/nav_quienes_somos"
+                android:icon="@drawable/ic_info"
+                android:title="¿Quiénes Somos?" />
+        </menu>
+    </item>
+
+    <item android:title="Autenticación">
+        <menu>
+            <item
+                android:id="@+id/nav_iniciar_sesion"
+                android:icon="@drawable/ic_login"
+                android:title="Iniciar Sesión" />
+            <item
+                android:id="@+id/nav_registro"
+                android:icon="@drawable/ic_registro"
+                android:title="Registro" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+
+</menu>

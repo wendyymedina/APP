@@ -1,0 +1,67 @@
+# =========================
+# Android Studio / Gradle
+# =========================
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+# Archivos de configuración de Android Studio
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/dictionaries
+.idea/libraries
+
+# =========================
+# Archivos del sistema
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Configuración local
+# =========================
+local.properties
+*.log
+
+# =========================
+# Capturas y datos temporales
+# =========================
+captures/
+.externalNativeBuild/
+.cxx/
+outputs/
+
+# =========================
+# Archivos de prueba y perfiles
+# =========================
+*.apk
+*.ap_
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# =========================
+# Archivos generados por Android
+# =========================
+bin/
+gen/
+out/
+
+# =========================
+# Otros
+# =========================
+*.keystore
+*.jks

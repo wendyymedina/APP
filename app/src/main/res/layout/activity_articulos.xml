@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout_articulos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".Articulos"
+    tools:openDrawer="start">
+
+    <!-- Contenido principal de la actividad Articulos -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/content_frame_articulos"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/background_image_articulos"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/arte"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="#A0000000"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <include
+            android:id="@+id/articulos_toolbar"
+            layout="@layout/app_toolbar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/articulos_toolbar">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ARTÍCULOS"
+                    android:textColor="@android:color/white"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:gravity="center_horizontal"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Inicio / Artículos"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"
+                    android:gravity="center_horizontal"
+                    android:layout_marginBottom="32dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MENÚ Y PRECIOS"
+                    android:textColor="@android:color/white"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:gravity="center_horizontal"
+                    android:layout_marginBottom="24dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal">
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="24dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="8dp"
+                        android:backgroundTint="#F8F0E5">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp"
+                            android:gravity="center_horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Arte Abstracto"
+                                android:textColor="@android:color/black"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="16dp" />
+
+                            <RelativeLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp">
+
+                                <ImageView
+                                    android:id="@+id/img_vasarely"
+                                    android:layout_width="180dp"
+                                    android:layout_height="180dp"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/abs1" tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="$12200"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    android:background="@drawable/rounded_price_tag" android:padding="8dp"
+                                    android:layout_alignParentTop="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginEnd="8dp" />
+                            </RelativeLayout>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="VICTOR VASARELY"
+                                android:textColor="#D2B48C"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Víctor Vasarely introdujo la ilusión óptica en el arte abstracto. Aunque muchos le consideran el padre del arte pop por su obra Zebra, su influencia abstracta le convierten en uno de los mejores pintores abstractos del mundo."
+                                android:textColor="@android:color/black"
+                                android:textSize="14sp"
+                                android:layout_marginBottom="16dp" />
+
+                            <Button
+                                android:id="@+id/btn_reservar_vasarely"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Comprar"
+                                android:textColor="@android:color/white"
+                                android:backgroundTint="#D2B48C"
+                                app:cornerRadius="8dp"
+                                android:paddingStart="24dp"
+                                android:paddingEnd="24dp" />
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="24dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="8dp"
+                        android:backgroundTint="#F8F0E5">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp"
+                            android:gravity="center_horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Arte Pop"
+                                android:textColor="@android:color/black"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="16dp" />
+
+                            <RelativeLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp">
+
+                                <ImageView
+                                    android:id="@+id/img_Pollock"
+                                    android:layout_width="180dp"
+                                    android:layout_height="180dp"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/abs2" tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="$50900"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    android:background="@drawable/rounded_price_tag"
+                                    android:padding="8dp"
+                                    android:layout_alignParentTop="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginEnd="8dp" />
+                            </RelativeLayout>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="JACKSON_POLLOCK"
+                                android:textColor="#D2B48C"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Este artista norteamericano es uno de los mayores exponentes del arte pop. Trabajó en los años 1960 como pintor de vallas publicitarias, por lo que su influencia en el pop art toma ese camino. En sus cuadros expresaba un nuevo realismo que más tarde se denominaría arte pop, preocupándose por transmitir a través del color y la textura."
+                                android:textColor="@android:color/black"
+                                android:textSize="14sp"
+                                android:layout_marginBottom="16dp" />
+
+                            <Button
+                                android:id="@+id/btn_Piccasso"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Comprar"
+                                android:textColor="@android:color/white"
+                                android:backgroundTint="#D2B48C"
+                                app:cornerRadius="8dp"
+                                android:paddingStart="24dp"
+                                android:paddingEnd="24dp" />
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="24dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="8dp"
+                        android:backgroundTint="#F8F0E5">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp"
+                            android:gravity="center_horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Arte Abstracto"
+                                android:textColor="@android:color/black"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="16dp" />
+
+                            <RelativeLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp">
+
+                                <ImageView
+                                    android:id="@+id/img_Vangoth"
+                                    android:layout_width="180dp"
+                                    android:layout_height="180dp"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/abs3" tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="$34900"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    android:background="@drawable/rounded_price_tag"
+                                    android:padding="8dp"
+                                    android:layout_alignParentTop="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginEnd="8dp" />
+                            </RelativeLayout>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="VANGOTH"
+                                android:textColor="#D2B48C"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Este artista norteamericano es uno de los mayores exponentes del arte pop. Trabajó en los años 1960 como pintor de vallas publicitarias, por lo que su influencia en el pop art toma ese camino. En sus cuadros expresaba un nuevo realismo que más tarde se denominaría arte pop, preocupándose por transmitir a través del color y la textura."
+                                android:textColor="@android:color/black"
+                                android:textSize="14sp"
+                                android:layout_marginBottom="16dp" />
+
+                            <Button
+                                android:id="@+id/btn_reservar_Vangoth"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Comprar"
+                                android:textColor="@android:color/white"
+                                android:backgroundTint="#D2B48C"
+                                app:cornerRadius="8dp"
+                                android:paddingStart="24dp"
+                                android:paddingEnd="24dp" />
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="24dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="8dp"
+                        android:backgroundTint="#F8F0E5">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp"
+                            android:gravity="center_horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Arte Pop"
+                                android:textColor="@android:color/black"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="16dp" />
+
+                            <RelativeLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp">
+
+                                <ImageView
+                                    android:id="@+id/img_Independiente"
+                                    android:layout_width="180dp"
+                                    android:layout_height="180dp"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/abs4" tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="$100900"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    android:background="@drawable/rounded_price_tag"
+                                    android:padding="8dp"
+                                    android:layout_alignParentTop="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginEnd="8dp" />
+                            </RelativeLayout>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="ARTISTA INDEPENDIENTE"
+                                android:textColor="#D2B48C"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Este artista norteamericano es uno de los mayores exponentes del arte pop. Trabajó en los años 1960 como pintor de vallas publicitarias, por lo que su influencia en el pop art toma ese camino. En sus cuadros expresaba un nuevo realismo que más tarde se denominaría arte pop, preocupándose por transmitir a través del color y la textura."
+                                android:textColor="@android:color/black"
+                                android:textSize="14sp"
+                                android:layout_marginBottom="16dp" />
+
+                            <Button
+                                android:id="@+id/btn_reservar_Independiente"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Comprar"
+                                android:textColor="@android:color/white"
+                                android:backgroundTint="#D2B48C"
+                                app:cornerRadius="8dp"
+                                android:paddingStart="24dp"
+                                android:paddingEnd="24dp" />
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="24dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="8dp"
+                        android:backgroundTint="#F8F0E5">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp"
+                            android:gravity="center_horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Arte Contemporaneo"
+                                android:textColor="@android:color/black"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="16dp" />
+
+                            <RelativeLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp">
+
+                                <ImageView
+                                    android:id="@+id/img_PieroVanPersie"
+                                    android:layout_width="180dp"
+                                    android:layout_height="180dp"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/abs5" tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="$70000"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    android:background="@drawable/rounded_price_tag"
+                                    android:padding="8dp"
+                                    android:layout_alignParentTop="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginEnd="8dp" />
+                            </RelativeLayout>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="PIERO VANPERSIE"
+                                android:textColor="#D2B48C"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Este artista norteamericano es uno de los mayores exponentes del arte pop. Trabajó en los años 1960 como pintor de vallas publicitarias, por lo que su influencia en el pop art toma ese camino. En sus cuadros expresaba un nuevo realismo que más tarde se denominaría arte pop, preocupándose por transmitir a través del color y la textura."
+                                android:textColor="@android:color/black"
+                                android:textSize="14sp"
+                                android:layout_marginBottom="16dp" />
+
+                            <Button
+                                android:id="@+id/btn_reservar_vanpersie"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Comprar"
+                                android:textColor="@android:color/white"
+                                android:backgroundTint="#D2B48C"
+                                app:cornerRadius="8dp"
+                                android:paddingStart="24dp"
+                                android:paddingEnd="24dp" />
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="24dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="8dp"
+                        android:backgroundTint="#F8F0E5">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp"
+                            android:gravity="center_horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Arte Occidental"
+                                android:textColor="@android:color/black"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="16dp" />
+
+                            <RelativeLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp">
+
+                                <ImageView
+                                    android:id="@+id/img_Takashi"
+                                    android:layout_width="180dp"
+                                    android:layout_height="180dp"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/abs6" tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="$90000"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    android:background="@drawable/rounded_price_tag"
+                                    android:padding="8dp"
+                                    android:layout_alignParentTop="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginEnd="8dp" />
+                            </RelativeLayout>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="HIDEO TAKASHI"
+                                android:textColor="#D2B48C"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Este artista norteamericano es uno de los mayores exponentes del arte pop. Trabajó en los años 1960 como pintor de vallas publicitarias, por lo que su influencia en el pop art toma ese camino. En sus cuadros expresaba un nuevo realismo que más tarde se denominaría arte pop, preocupándose por transmitir a través del color y la textura."
+                                android:textColor="@android:color/black"
+                                android:textSize="14sp"
+                                android:layout_marginBottom="16dp" />
+
+                            <Button
+                                android:id="@+id/btn_reservar_takashi"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Comprarr"
+                                android:textColor="@android:color/white"
+                                android:backgroundTint="#D2B48C"
+                                app:cornerRadius="8dp"
+                                android:paddingStart="24dp"
+                                android:paddingEnd="24dp" />
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Navigation View (el menú lateral) -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view_articulos"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:fitsSystemWindows="true"
+        android:background="@android:color/white"
+        app:headerLayout="@layout/nav_header_main"
+        app:menu="@menu/drawer_menu" />
+
+</androidx.drawerlayout.widget.DrawerLayout>
